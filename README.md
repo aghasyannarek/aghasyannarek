@@ -11,7 +11,7 @@
 </p>
 
 <p>
-<img src="cards/activity.svg" width="100%" alt="Contributions per month: 1,202 contributions, current streak 1 day, 219 active days. Busiest day: 22 Jul 2026 with 116 contributions. Calendar dates 2025-01-01 to 2026-12-20; boundary months are partial.">
+<img src="cards/activity.svg" width="100%" alt="Contributions per month: 1,202 contributions, current streak 0 days, 219 active days. Busiest day: 22 Jul 2026 with 116 contributions. Calendar dates 2025-01-01 to 2026-12-21; boundary months are partial.">
 </p>
 
 <p>
@@ -27,7 +27,7 @@
 </p>
 
 <p>
-<img src="cards/contribution-graph.svg" width="100%" alt="GitHub contribution graph: 1202 contributions from 2025-01-01 to 2026-12-20. Green cells indicate contribution activity, including anonymous private activity shared on the public GitHub profile.">
+<img src="cards/contribution-graph.svg" width="100%" alt="GitHub contribution graph: 1202 contributions from 2025-01-01 to 2026-12-21. Green cells indicate contribution activity, including anonymous private activity shared on the public GitHub profile.">
 </p>
 
 <details>
